@@ -1,0 +1,29 @@
+export interface OrgProfileType {
+  id: string;
+  name: string;
+  companyLogo: string;
+  companyEmail: string;
+  companyPhone?: string;
+  companyBio: string;
+  tagline?: string;
+  industry: string;
+  foundedYear: string;
+  numberOfEmployees: string;
+  CEOName: string;
+  companyType: string;
+  revenueRange?: string;
+  address?: string;
+  city: string;
+  state?: string;
+  country: string;
+  zipCode?: string;
+  website?: string;
+  linkedinLink?: string;
+  twitterLink?: string;
+  githubLink?: string;
+  glassdoorLink?: string;
+  bannerImage?: string;
+  companyImages: string[];
+  perks: string[];
+  techStack: string[];
+}
